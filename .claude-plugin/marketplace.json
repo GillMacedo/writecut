@@ -1,0 +1,14 @@
+{
+  "name": "writecut-marketplace",
+  "description": "Marketplace for writecut, which finds Go HTTP handlers that a WriteTimeout or TimeoutHandler cuts off.",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "writecut",
+      "source": "./plugin",
+      "description": "Find Go HTTP handlers that an http.Server WriteTimeout or http.TimeoutHandler cuts off: server-sent events, flushed NDJSON, httputil.ReverseProxy streams and MCP go-sdk Streamable HTTP and SSE handlers, with no SetWriteDeadline on the way."
+    }
+  ]
+}
